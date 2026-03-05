@@ -188,5 +188,5 @@ system = {
 
 
 #from mamdani_visualizer_matplotlib import visualize  # pip install matplotlib numpy
-from visualizer.mamdani.mamdani_visualizer_pyqt import visualize       # pip install PyQt6 pyqtgraph numpy
+from mamdani_visualizer_pyqt import visualize       # pip install PyQt6 pyqtgraph numpy
 visualize(system)
